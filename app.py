@@ -2,8 +2,8 @@ import streamlit as st
 import joblib
 
 # Load saved model and vectorizer
-model = joblib.load("models/spam_model.pkl")
-cv = joblib.load("models/cv.pkl")
+model = joblib.load("spam_model.pkl")
+cv = joblib.load("cv.pkl")
 
 # Prediction function
 def predict_message(msg):
@@ -26,3 +26,4 @@ if st.button("Predict"):
         st.write(f"**Confidence:** {confidence:.2f}%")
     else:
         st.write("Please enter a message.")
+
